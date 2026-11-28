@@ -1,0 +1,10 @@
+# orchestrator / scaffolding (not part of the entry)
+TASK.md
+_test_out/
+node_modules/
+
+# local debugging helpers (not part of the entry)
+_*.mjs
+_*.md
+_solve_dbg.mjs
+baselines_makefun_diff.mjs
